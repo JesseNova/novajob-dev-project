@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Hub Tablet</title>
+  <link rel="stylesheet" href="tablestyle.css" />
+</head>
+<body>
+  <div class="tablet">
+    <!-- Side Navigation -->
+    <div id="sidebar" class="sidebar">
+      <button class="close-btn" onclick="toggleSidebar()">✕</button>
+      <ul>
+        <li>Dashboard</li>
+        <li>Jobs</li>
+        <li>Stats</li>
+        <li>Settings</li>
+      </ul>
+    </div>
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <button class="open-btn" onclick="toggleSidebar()">☰</button>
+      <div class="header">FireNova Jobs</div>
+      <div class="profile">
+        <img src="https://via.placeholder.com/40" alt="Profile" class="profile-pic"/>
+        <div class="profile-info">
+          <div class="username">Username</div>
+          <div class="level">Level: 12</div>
+          <div class="xp">XP: 870 / 1000</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div class="map-container">
+        <div class="map-placeholder"><img class="map" src="files/map.jpeg" alt=""></div>
+      </div>
+      <div class="button-row">
+        <button class="job-btn start" onclick="startJob()">Start Job</button>
+        <button class="job-btn cancel">Cancel Job</button>
+      </div>
+    </div>
+  </div>
+  <script src="tabletscript.js"></script>
+</body>
+</html>

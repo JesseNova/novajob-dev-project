@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Hub Tablet</title>
+  <link rel="stylesheet" href="tablestyle.css" />
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+
+<body>
+  <div class="tablet">
+    <div class="camera"></div>
+
+    <div class="screen">
+      <!-- Top Bar -->
+      <div class="topbar">
+        <div class="leftsidebar">
+          <p>jobPad</p>
+          <i class='bx bx-wifi' style='color:#ffffff'></i>
+        </div>
+        <div class="middlebar">
+          <p>12:14 PM</p>
+        </div>
+        <div class="rightsidebar">
+          <i class='bx bx-battery-3' style='color:#ffffff'></i>
+          <img class="batteryicon" src="files/battery.png" alt="">
+        </div>
+      </div>
+
+      <!-- Content Area: Home or App screen -->
+      <div class="screen-content" id="screen-content">
+        <!-- HOME SCREEN -->
+        <div class="applist" id="home-screen">
+          <div class="app-container">
+            <div class="app spotifyapp" onclick="openApp('spotify-app')"></div>
+            <div class="app-label">Spotify</div>
+          </div>
+          <div class="app-container">
+            <div class="app youtubeapp" onclick="openApp('youtube-app')"></div>
+            <div class="app-label">YouTube</div>
+          </div>
+          <div class="app-container">
+            <div class="app settingsapp" onclick="openApp('settings-app')"></div>
+            <div class="app-label">Settings</div>
+          </div>
+          <div class="app-container">
+            <div class="app highwayjobapp" onclick="openApp('highwayjob-app')"></div>
+            <div class="app-label">Highway Job</div>
+          </div>
+        </div>
+
+        <!-- APP WINDOWS (hidden initially) -->
+        <div class="app-window" id="spotify-app">
+          <div class="app-header">
+            <span>Spotify</span>
+          </div>
+          <div class="app-body">
+            <p>This is the Spotify app content!</p>
+          </div>
+        </div>
+
+        <div class="app-window" id="youtube-app">
+          <div class="app-header">
+            <span>YouTube</span>
+          </div>
+          <div class="app-body">
+            <p>This is the YouTube app content!</p>
+          </div>
+        </div>
+        <div class="app-window" id="settings-app">
+          <div class="app-header">
+            <span>Settings</span>
+          </div>
+          <div class="app-body">
+            <p>This is the Settings app content!</p>
+          </div>
+        </div>
+        <div class="app-window" id="highwayjob-app">
+          <div class="app-header highway">
+            <span>Highway Job</span>
+          </div>
+          <div class="app-body">
+            <p>Dive into the chaos with the <span>Highway Cleaning Job!</span> Dash into busy traffic to collect
+              valuable debris, lost cargo, and mysterious roadside items scattered along the highway. The more you grab,
+              the more you can sell but stay alert! The cops are always watching, and cleaning the wrong lane might land
+              you in trouble. Risk meets reward in this fast-paced, high-stakes hustle!</p>
+            <div class="imgcontainer">
+              <img src="files/holder.png" alt="">
+            </div>
+
+            <div class="bottom-container">
+              <button class="start-job" onclick="startJob()">Start Job</button>
+              <button class="stop-job" onclick="stopJob()">Stop Job</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home Button to return to home screen -->
+    <div class="home-button" onclick="goHome()"></div>
+  </div>
+
+  <script src="tabletscript.js"></script>
+</body>
+
+</html>
